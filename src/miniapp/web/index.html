@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Zeus Terminal</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">⚡ ZEUS TERMINAL</div>
+    <div id="statusLine" class="status-line">Connecting…</div>
+  </header>
+
+  <main id="screen"></main>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <nav class="tabs">
+    <button data-tab="portfolio" class="tab active">💼 Portfolio</button>
+    <button data-tab="scanner" class="tab">🔎 Scanner</button>
+    <button data-tab="agent" class="tab">🤖 Agent</button>
+    <button data-tab="live" class="tab">🔴 Live</button>
+    <button data-tab="more" class="tab">⚙️ More</button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>

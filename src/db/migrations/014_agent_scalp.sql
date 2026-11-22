@@ -1,0 +1,7 @@
+-- 014: Scalping retune — trailing stop for the Auto Trading Agent.
+-- Agent positions get a trailing stop (locks in gains as price rises,
+-- exits fast when it turns), stored per owner. 0 = off.
+-- The column is added by the guarded ALTER in src/db/index.ts (the
+-- same pattern as trades.source in 012): a bare ALTER in this file
+-- would fail with "duplicate column" when a database is reopened,
+-- because migrations run on every open.
